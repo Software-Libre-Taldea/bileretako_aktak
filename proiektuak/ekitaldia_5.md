@@ -6,16 +6,15 @@
   - Ekain (plan 9)
   - Mikel (Lambda calculus)
   - Ainhize (Adimen artifiziala)
-- Mahai ingurua (1.5h)
-  - Zer gertatuko da LLM eta software libre proiektuekin?
-  - Software librea eta auto-ikaskuntza
+- Mahai ingurua (1.5h) Lukas
   - Burujabetza digitala: nola independizatu teknologika handietik
+- Bazkaria
+    - Burrito/Poke CIY
 - Altxorraren bila (2h)
-- Kartela
+- Kartela + pantaila (urtarrilak 18ko astian)
   - Menu bat bezelako kartela
   - Pikante nibela frikitasuna adierazteko
 - Afari eta bazkari frikia
-- ~~Battle royale jokoa~~
 
 ## Egitekoak
 
@@ -24,9 +23,12 @@
 - Mahai ingurua organizatu
 - Altxorraren bila organizatu
 - Kafeak eskatu
+- Bazkaria antolatu / egin
 
 ## Bileretan komentatutakoa
-
+- 2026-ko abenduaren 15a
+  - Bazkaltzeko burrito / poke
+  - 
 - 2026-ko abenduaren 4a
   - 10tan hasiera + ekitaldiaren irekiera 15min
   - Hitzaldiak (bi sesio, bakoitza 1h):
